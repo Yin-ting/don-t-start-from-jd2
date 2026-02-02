@@ -1,0 +1,7 @@
+{
+  "name": "Don't Start From JD",
+  "description": "A minimalist resume builder that prioritizes your authentic experience over generic job description copying. Follow a 4-step workflow to build an impact-driven, ATS-friendly resume.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
